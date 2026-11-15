@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>简念® 颂钵疗愈师培训 · 7天三级进阶 · 食宿全包 ¥5,800</title>
+<meta name="description" content="简念颂钵音疗中心——上海第一家颂钵主题音疗中心。7天三级进阶（初级→中级→高级）颂钵疗愈师培训，食宿全包 ¥5,800/人，小班手把手，双证认证。">
+<style>
+  :root{
+    --ink:#1a1a1a;
+    --paper:#ffffff;
+    --gray:#6f6f6f;
+    --line:#e5e2dc;
+    --bronze:#9a6b3f;
+    --bronze-deep:#7a5330;
+    --cream:#faf8f4;
+    --muted:#a8a8a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Serif SC","Songti SC","SimSun","WenQuanYi Micro Hei",serif;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px;}
+
+  /* ===== 顶部 ===== */
+  .topbar{
+    border-bottom:1px solid var(--line);
+    padding:14px 22px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-family:"Helvetica Neue",Arial,sans-serif;
+    font-size:11px;
+    letter-spacing:.15em;
+    color:var(--gray);
+    text-transform:uppercase;
+  }
+  .topbar .brand-mark{font-family:Georgia,serif;font-size:15px;letter-spacing:.4em;color:var(--ink);font-weight:700;}
+
+  /* ===== Hero ===== */
+  .hero{
+    text-align:center;
+    padding:70px 22px 60px;
+    background:linear-gradient(180deg,var(--cream) 0%,var(--paper) 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero .kicker{
+    font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:.2em;color:var(--bronze);
+  }
+  .hero h1{
+    margin:22px auto 14px;
+    font-size:44px;
+    font-weight:900;
+    line-height:1.25;
+    letter-spacing:.02em;
+    max-width:760px;
+  }
+  .hero h1 em{font-style:normal;color:var(--bronze);}
+  .hero .sub{
+    font-size:16px;letter-spacing:.08em;line-height:2.1;color:#3a3a3a;
+  }
+  .hero .sub b{background:var(--ink);color:#fff;padding:1px 9px;font-weight:400;}
+  .hero .price-pill{
+    display:inline-block;margin-top:28px;
+    border:2px solid var(--bronze);
+    padding:14px 30px;
+    font-family:Georgia,serif;
+  }
+  .hero .price-pill .num{font-size:40px;font-weight:900;letter-spacing:.02em;color:var(--bronze);}
+  .hero .price-pill .unit{font-size:14px;letter-spacing:.15em;color:var(--gray);display:block;margin-top:2px;}
+  .hero .cta{
+    display:inline-block;margin-top:26px;
+    background:var(--bronze);color:#fff;
+    padding:15px 46px;font-size:16px;letter-spacing:.2em;
+    border-radius:2px;transition:.2s;
+  }
+  .hero .cta:hover{background:var(--bronze-deep);}
+  .hero .cta-note{margin-top:14px;font-size:12.5px;color:var(--gray);font-family:"Helvetica Neue",Arial,sans-serif;}
+
+  /* ===== 章节标题 ===== */
+  .sec{padding:66px 0 10px;}
+  .sec .kicker{
+    font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:.22em;color:var(--bronze);
+    text-align:center;
+  }
+  .sec h2{
+    font-size:30px;font-weight:900;text-align:center;letter-spacing:.05em;line-height:1.35;
+    margin:14px 0 18px;
+  }
+  .sec .lead{text-align:center;font-size:15.5px;color:#3a3a3a;max-width:640px;margin:0 auto 34px;line-height:2.05;}
+  .divider{width:56px;height:3px;background:var(--ink);margin:0 auto 40px;}
+
+  /* ===== 痛点 ===== */
+  .pains{list-style:none;max-width:620px;margin:0 auto;}
+  .pains li{
+    border-bottom:1px solid var(--line);
+    padding:16px 4px 16px 30px;position:relative;font-size:16px;color:#2a2a2a;
+  }
+  .pains li::before{content:"·";position:absolute;left:8px;top:14px;font-size:26px;color:var(--bronze);line-height:1;}
+
+  .turn{
+    text-align:center;margin:44px auto 0;max-width:660px;
+    background:var(--ink);color:#fff;padding:30px 28px;font-size:18px;line-height:2;
+  }
+  .turn b{color:#e9c9a5;font-weight:400;}
+
+  /* ===== 阶段卡 ===== */
+  .stage{
+    border:1px solid var(--ink);
+    margin:30px 0;
+    padding:30px 28px 26px;
+    position:relative;
+  }
+  .stage .tag{
+    display:inline-block;background:var(--ink);color:#fff;
+    font-size:11.5px;letter-spacing:.18em;padding:3px 12px;margin-bottom:12px;
+  }
+  .stage.hl{border:2px solid var(--bronze);background:var(--cream);}
+  .stage.hl .tag{background:var(--bronze);}
+  .stage .lvl{
+    font-family:Georgia,serif;font-style:italic;font-size:12px;letter-spacing:.25em;color:var(--gray);
+  }
+  .stage h3{font-size:26px;font-weight:900;letter-spacing:.05em;margin:6px 0 2px;}
+  .stage .days{font-size:13.5px;color:var(--bronze);letter-spacing:.08em;font-weight:700;margin-bottom:14px;}
+  .stage .goal{
+    background:#fff;border-left:3px solid var(--ink);padding:12px 16px;font-size:14.5px;margin-bottom:18px;
+  }
+  .stage.hl .goal{border-left-color:var(--bronze);}
+  .stage .list{list-style:none;font-size:15px;line-height:2.05;}
+  .stage .list li{padding-left:20px;position:relative;color:#2a2a2a;}
+  .stage .list li::before{content:"—";position:absolute;left:0;color:var(--bronze);}
+  .stage .out{
+    margin-top:16px;padding-top:14px;border-top:1px dashed var(--ink);
+    font-size:14px;color:#2a2a2a;
+  }
+  .stage .out b{font-weight:900;}
+
+  /* ===== 高级专项 ===== */
+  .matrix{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:28px 0;
+  }
+  .matrix .cell{border:1px solid var(--line);padding:18px 18px;background:#fff;}
+  .matrix .cell b{display:block;font-size:16px;margin-bottom:4px;letter-spacing:.03em;}
+  .matrix .cell span{font-size:13.5px;color:var(--gray);line-height:1.8;}
+
+  /* ===== 价格 ===== */
+  .price-hero{
+    text-align:center;border:2px solid var(--bronze);background:var(--cream);
+    padding:38px 26px;margin:30px 0;
+  }
+  .price-hero .big{font-family:Georgia,serif;font-size:56px;font-weight:900;color:var(--bronze);line-height:1;}
+  .price-hero .unit{font-size:15px;letter-spacing:.15em;color:var(--gray);margin-top:8px;}
+  .price-hero .note{margin-top:12px;font-size:14px;color:#3a3a3a;}
+  .incl{list-style:none;margin:26px 0;}
+  .incl li{
+    display:flex;gap:14px;padding:14px 2px;border-bottom:1px solid var(--line);font-size:15.5px;align-items:baseline;
+  }
+  .incl li .k{flex:0 0 120px;font-weight:900;letter-spacing:.04em;color:var(--bronze);}
+  .incl li .v{flex:1;color:#2a2a2a;}
+  .value-note{
+    text-align:center;font-size:14.5px;color:var(--gray);background:var(--cream);
+    padding:16px 18px;border:1px dashed var(--bronze);line-height:1.9;
+  }
+
+  /* ===== 导师 ===== */
+  .teacher{display:flex;gap:30px;align-items:center;margin:30px 0;flex-wrap:wrap;}
+  .teacher .photo{flex:0 0 220px;border:1px solid var(--line);}
+  .teacher .photo img{width:100%;height:auto;}
+  .teacher .bio{flex:1;min-width:260px;}
+  .teacher .bio h3{font-size:24px;font-weight:900;margin-bottom:6px;}
+  .teacher .bio .role{font-size:13px;color:var(--bronze);letter-spacing:.1em;margin-bottom:14px;}
+  .teacher .bio ul{list-style:none;font-size:15px;line-height:2;}
+  .teacher .bio ul li{padding-left:18px;position:relative;color:#2a2a2a;}
+  .teacher .bio ul li::before{content:"·";position:absolute;left:0;color:var(--bronze);font-size:20px;line-height:1.6;}
+
+  /* ===== 双证 ===== */
+  .certs{display:flex;gap:16px;margin:28px 0;flex-wrap:wrap;}
+  .cert-card{flex:1 1 260px;border:1px solid var(--ink);padding:24px 20px;}
+  .cert-card .type{font-family:Georgia,serif;font-style:italic;font-size:12px;letter-spacing:.2em;color:var(--gray);}
+  .cert-card h4{font-size:20px;font-weight:900;margin:6px 0 8px;line-height:1.4;}
+  .cert-card p{font-size:14px;color:#2a2a2a;line-height:1.9;}
+
+  /* ===== 变现 ===== */
+  .paths{list-style:none;margin:26px 0;}
+  .paths li{
+    display:flex;gap:16px;padding:18px 2px;border-bottom:1px solid var(--line);align-items:baseline;
+  }
+  .paths li .n{font-family:Georgia,serif;font-style:italic;font-size:30px;color:var(--bronze);flex:0 0 46px;line-height:1;}
+  .paths li .t b{display:block;font-size:16.5px;margin-bottom:2px;}
+  .paths li .t span{font-size:14px;color:var(--gray);}
+
+  /* ===== FAQ ===== */
+  .qa-item{border-bottom:1px solid var(--line);padding:16px 0;}
+  .qa-item summary{
+    cursor:pointer;font-size:16px;font-weight:700;list-style:none;
+    display:flex;align-items:baseline;gap:12px;
+  }
+  .qa-item summary::-webkit-details-marker{display:none;}
+  .qa-item summary::before{
+    content:"Q";flex:0 0 auto;width:24px;height:24px;
+    background:var(--bronze);color:#fff;font-family:Georgia,serif;font-size:13px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .qa-item summary .q-mark{margin-left:auto;font-family:Georgia,serif;font-style:italic;color:var(--gray);font-size:14px;}
+  .qa-item[open] summary .q-mark::after{content:"−";}
+  .qa-item summary .q-mark::after{content:"+";}
+  .qa-item .ans{
+    margin:12px 0 0 36px;font-size:15px;color:#333;padding:14px 16px;
+    background:var(--cream);border-left:2px solid var(--bronze);
+  }
+
+  /* ===== 安全 ===== */
+  .safety{
+    background:var(--ink);color:#fff;padding:30px 26px;margin:30px 0;line-height:2.1;
+  }
+  .safety .label{
+    display:block;font-family:Georgia,serif;font-style:italic;font-size:12px;letter-spacing:.25em;
+    color:#b9b9b9;margin-bottom:10px;
+  }
+  .safety ul{list-style:none;font-size:14.5px;}
+  .safety ul li::before{content:"· ";color:#e9c9a5;}
+
+  /* ===== CTA ===== */
+  .apply{
+    background:var(--ink);color:#fff;padding:54px 26px;margin:60px 0 0;text-align:center;
+  }
+  .apply .kicker{font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:.3em;color:#b9b9b9;}
+  .apply h3{font-size:34px;font-weight:900;margin:12px 0 8px;letter-spacing:.08em;}
+  .apply .line{width:50px;height:2px;background:#fff;margin:18px auto;}
+  .apply .steps{max-width:520px;margin:0 auto;font-size:15px;line-height:2.2;text-align:left;}
+  .apply .steps b{font-family:Georgia,serif;font-style:italic;margin-right:10px;}
+  .apply .contact{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:30px;}
+  .apply .qr{text-align:center;}
+  .apply .qr img{width:240px;max-width:76vw;height:auto;border:3px solid #fff;background:#fff;}
+  .apply .qr-cap{margin-top:14px;font-size:14px;letter-spacing:.06em;}
+  .apply .qr-cap b{display:block;font-size:17px;letter-spacing:.12em;margin-bottom:4px;}
+  .apply .qr-cap span{font-size:12.5px;color:rgba(255,255,255,.82);font-family:"Helvetica Neue",Arial,sans-serif;}
+  .apply .info{width:100%;max-width:520px;text-align:left;border-top:1px solid rgba(255,255,255,.4);padding-top:24px;line-height:2;}
+  .apply .info p{font-size:15px;margin-bottom:12px;}
+  .apply .info p b{font-size:12px;letter-spacing:.18em;color:rgba(255,255,255,.7);font-family:"Helvetica Neue",Arial,sans-serif;font-weight:400;}
+  .apply .info a{border-bottom:1px solid #fff;padding-bottom:1px;}
+
+  footer{
+    border-top:1px solid var(--line);padding:28px 22px 44px;text-align:center;
+    font-size:12px;color:var(--gray);letter-spacing:.1em;line-height:2;
+  }
+  footer .big{font-size:18px;font-weight:900;letter-spacing:.3em;color:var(--ink);margin-bottom:6px;}
+
+  @media(max-width:640px){
+    .hero h1{font-size:31px;}
+    .hero .price-pill .num{font-size:32px;}
+    .sec h2{font-size:24px;}
+    .stage h3{font-size:22px;}
+    .matrix{grid-template-columns:1fr;}
+    .teacher{justify-content:center;text-align:center;}
+    .teacher .photo{flex:0 0 180px;}
+    .price-hero .big{font-size:44px;}
+    .apply h3{font-size:26px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="brand-mark">J A N I N E · 简 念</span>
+  <span>Singing Bowl Training</span>
+</div>
+
+<!-- ===== Hero ===== -->
+<header class="hero">
+  <div class="kicker">— 上海第一家颂钵主题音疗中心 · 创立于 2019 —</div>
+  <h1>7 天，从「第一次敲钵」<br>到<em>独立执业的颂钵疗愈师</em></h1>
+  <div class="sub">
+    初级 → 中级 → 高级，三级进阶<br>
+    <b>小班手把手</b> · <b>食宿全包</b> · <b>双证认证</b>
+  </div>
+  <div class="price-pill">
+    <span class="num">¥5,800</span>
+    <span class="unit">/ 人 · 7 天 6 夜食宿全包</span>
+  </div>
+  <div>
+    <a class="cta" href="#apply">立即咨询报名</a>
+    <div class="cta-note">微信 ReynSound · 电话 16602122575 · 每日 09:00–21:00</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ===== 痛点 ===== -->
+  <section class="sec" id="pain">
+    <div class="kicker">— 先对号入座 —</div>
+    <h2>你是不是，也卡在这些地方？</h2>
+    <div class="divider"></div>
+    <ul class="pains">
+      <li>想靠身心疗愈转型或做副业，却不知道第一步该迈到哪</li>
+      <li>刷了很多颂钵视频，自己敲，却始终「没手感、没底气」</li>
+      <li>想开一场音疗个案或沙龙，又怕流程不对、边界不清、不敢收费</li>
+      <li>理论学了一大堆，一上手就废，越学越焦虑</li>
+    </ul>
+    <div class="turn">
+      你缺的从来不是「更多知识」，而是——<br><b>一位带你上手的老师</b>，和<b>一条能落地的路径</b>。
+    </div>
+  </section>
+
+  <!-- ===== 解决方案 ===== -->
+  <section class="sec" id="method">
+    <div class="kicker">— 我们的解法 —</div>
+    <h2>7 天沉浸式，把「知道」变成「做到」</h2>
+    <div class="divider"></div>
+    <p class="lead">
+      线下课只做两件事：<b>体证</b> 与 <b>手感</b>。慢即是快，手上的功夫比嘴上的道理重要。
+      七天里关掉手机、住进农庄，把时间全部交给练习。
+    </p>
+    <div class="matrix">
+      <div class="cell"><b>当场敲 · 当场带 · 当场复盘</b><span>不背死知识，教师现场纠正力度、角度、节奏。</span></div>
+      <div class="cell"><b>三级递进</b><span>自疗 → 个案 → 独立执业，每一步都有明确的考核与产出。</span></div>
+      <div class="cell"><b>食宿全包</b><span>农庄安静自然，是天然道场；七天只管沉浸，不必操心吃住。</span></div>
+      <div class="cell"><b>小班制</b><span>导师亲授，确保每位学员都能被看见、被纠正、被带到位。</span></div>
+    </div>
+  </section>
+
+  <!-- ===== 三阶段 ===== -->
+  <section class="sec" id="stages">
+    <div class="kicker">— 三级进阶 —</div>
+    <h2>七个日夜，三个阶段，一步一阶</h2>
+    <div class="divider"></div>
+    <p class="lead">对应开源教材五大章节，<b>初级重认知与手感，中级重个案与流程，高级重深度、整合与心法。</b></p>
+
+    <div class="stage">
+      <span class="tag">阶段 01 · 初级</span>
+      <div class="lvl">— FOUNDATION —</div>
+      <h3>钵音初遇</h3>
+      <div class="days">Day 1 · 建立认知与手感</div>
+      <div class="goal">教学目标：建立对颂钵的科学认知，掌握基础手法，能完成 10 分钟自我疗愈。</div>
+      <ul class="list">
+        <li>开场钵音冥想，钵之型 / 名 / 质，喜马拉雅金属钵源流</li>
+        <li>选钵与鉴别，周边配件认知</li>
+        <li>手法基功：持钵、中心音 / 边缘音敲法、磨钵、止音</li>
+        <li>单钵自疗：头钵、肩颈、心区、腹部、足底接地</li>
+        <li>空间净化、气场清理、能量水制作、颂钵清洁保养</li>
+      </ul>
+      <div class="out"><b>产出：</b>零基础也能完成一场自我疗愈，拿到开启这门手艺的「手感」。</div>
+    </div>
+
+    <div class="stage">
+      <span class="tag">阶段 02 · 中级</span>
+      <div class="lvl">— PRACTITIONER —</div>
+      <h3>钵音疗愈</h3>
+      <div class="days">Day 2–4 · 从自疗走向疗愈他人</div>
+      <div class="goal">教学目标：建立个案思维，能完成 60 分钟一对一个案与 30 分钟小型音浴。</div>
+      <ul class="list">
+        <li>声音四要素、同频共振、调频脑波，七脉轮精解</li>
+        <li>自我能量保护，疗愈师边界与转介意识</li>
+        <li>单钵 / 三钵流程，经络基础（膀胱经、督脉、脾胃经）</li>
+        <li>专项方案：心轮舒压、背部督脉、失眠焦虑</li>
+        <li>60 分钟完整个案对练，小型音浴设计与模拟沙龙</li>
+      </ul>
+      <div class="out"><b>产出：</b>可以开始收费做基础个案、开小型音浴沙龙，把兴趣变成一门能接单的手艺。</div>
+    </div>
+
+    <div class="stage hl">
+      <span class="tag">阶段 03 · 高级</span>
+      <div class="lvl">— MENTOR LEVEL —</div>
+      <h3>钵境导师</h3>
+      <div class="days">Day 5–7 · 深度、整合与心法</div>
+      <div class="goal">教学目标：处理复杂身心卡点，多疗法整合，能独立设计 90 分钟主题音乐会，具备商业运营与带教能力。</div>
+      <ul class="list">
+        <li>深度音浴体证，颂钵生命智慧（空性 · 人即钵、自主行修、利他中道）</li>
+        <li>多钵阵法：三钵情绪释放、七钵重置、大卫星阵</li>
+        <li>高级专项：失眠头痛、偏头痛、胃部、腰肌、肝胆、肺区</li>
+        <li>自然疗法整合：呼吸 + 瑜伽 + 芳香 + 颂钵 + 唱诵</li>
+        <li>90 分钟主题音乐会设计与公开实战，商业模块与带教</li>
+      </ul>
+      <div class="out"><b>产出：</b>导师级证书，可独立执业、开导师课、进入讲师孵化池。</div>
+    </div>
+  </section>
+
+  <!-- ===== 高级深挖 ===== -->
+  <section class="sec" id="advanced">
+    <div class="kicker">— 高级，是分水岭 —</div>
+    <h2>前四天学会「做」，后三天学会「独当一面」</h2>
+    <div class="divider"></div>
+    <p class="lead">
+      大多数人学颂钵，卡在「会敲」和「会疗愈」之间。高级阶段的真正价值，是让你从
+      <b>「会做一套手法」</b>，升级到<b>「能独立判断、设计、带场、并持续变现」</b>。
+    </p>
+    <div class="matrix">
+      <div class="cell"><b>深度个案</b><span>复杂身心卡点的分类、评估边界与转介，敢接「难」的个案。</span></div>
+      <div class="cell"><b>多钵阵法</b><span>三钵情绪释放、七钵重置、大卫星阵，从单钵进阶到组合疗愈。</span></div>
+      <div class="cell"><b>90 分钟音乐会</b><span>从净手仪式到行钵流程，独立策划并落地一场主题音疗会。</span></div>
+      <div class="cell"><b>商业与带教</b><span>定价、邀约、场域布置、私域转化，以及 5 分钟带教演示。</span></div>
+    </div>
+    <div class="value-note">
+      高级阶段考核通过即颁发<b>「高级钵境疗愈导师」</b>证书，<br>可独立执业、开设导师课、进入简念讲师孵化池。
+    </div>
+  </section>
+
+  <!-- ===== 价格 ===== -->
+  <section class="sec" id="price">
+    <div class="kicker">— 一份踏实的投资 —</div>
+    <h2>¥5,800 的 7 天，到底包含了什么？</h2>
+    <div class="divider"></div>
+
+    <div class="price-hero">
+      <div class="big">¥5,800<span style="font-size:20px;"> / 人</span></div>
+      <div class="unit">7 天 6 夜 · 食宿全包 · 三级进阶</div>
+      <div class="note">初级 → 中级 → 高级，从零基础到独立执业，一次到位。</div>
+    </div>
+
+    <ul class="incl">
+      <li><span class="k">课程</span><span class="v">7 天完整三级课程（初级 1 天 + 中级 3 天 + 高级 3 天），润泽老师亲授</span></li>
+      <li><span class="k">食宿</span><span class="v">启东田仓农庄 7 天 6 夜，全餐 + 住宿全包，安静自然，天然道场</span></li>
+      <li><span class="k">教材</span><span class="v">开源教材《颂钵疗愈师培训教材》全本 + 预习包 + AI 提问模板</span></li>
+      <li><span class="k">证书</span><span class="v">考核通过颁发双证（国家职业证书 + 简念颂钵音疗证书）</span></li>
+      <li><span class="k">售后</span><span class="v">结营后 21 天线上打卡陪练 + 复训资格（仅收食宿成本 400–600 元/次）</span></li>
+    </ul>
+
+    <div class="value-note">
+      原三阶段单独报名合计 <b>¥12,840</b>，现 7 天进阶营<b>食宿全包仅 ¥5,800</b>，<br>
+      还支持订金锁位、余款开课前 30 天结清。
+    </div>
+  </section>
+
+  <!-- ===== 导师 ===== -->
+  <section class="sec" id="teacher">
+    <div class="kicker">— 谁来教你 —</div>
+    <h2>跟对人，少走七年弯路</h2>
+    <div class="divider"></div>
+    <div class="teacher">
+      <div class="photo"><img src="docs/assets/导师宣传照.jpg" alt="润泽老师"></div>
+      <div class="bio">
+        <h3>润泽老师</h3>
+        <div class="role">简念颂钵音疗中心创始人 · 资深颂钵疗愈师 · 音疗培训导师</div>
+        <ul>
+          <li>2019 年于上海创立简念颂钵音疗中心，专注声音疗愈与身心整合</li>
+          <li>深耕颂钵、铜锣、水晶钵、人声唱诵等多乐器整合疗愈</li>
+          <li>长期带领企业减压、文旅沉浸夜、女性主题疗愈场与导师孵化课</li>
+          <li>七年一线疗愈经验，累计带领音疗场超过 800 场</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 双证 ===== -->
+  <section class="sec" id="cert">
+    <div class="kicker">— 国家背书 + 品牌专业 —</div>
+    <h2>结业不是终点，是执业起点</h2>
+    <div class="divider"></div>
+    <div class="certs">
+      <div class="cert-card">
+        <div class="type">— 国家职业证书 —</div>
+        <h4>《颂钵疗愈师》职业技能证书</h4>
+        <p>中国智慧工程研究会颁发，国家认可，为职业技能提供背书。</p>
+      </div>
+      <div class="cert-card">
+        <div class="type">— 品牌专业认证 —</div>
+        <h4>简念颂钵音疗证书</h4>
+        <p>品牌专业认证，具备独立执业资质，官网可查编号。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 变现 ===== -->
+  <section class="sec" id="earn">
+    <div class="kicker">— 学完能做什么 —</div>
+    <h2>三条清晰的变现路径</h2>
+    <div class="divider"></div>
+    <ul class="paths">
+      <li><span class="n">01</span><span class="t"><b>一对一颂钵疗愈个案</b><span>中级起即可收费做基础个案，高级接深度个案，按次收费。</span></span></li>
+      <li><span class="n">02</span><span class="t"><b>集体颂钵音乐会 / 沙龙</b><span>小团音浴、企业减压、文旅沉浸夜，按场次与人数计费。</span></span></li>
+      <li><span class="n">03</span><span class="t"><b>颂钵疗愈课程与导师课</b><span>高级可独立开课、带教，进入简念讲师孵化池，做课程讲师。</span></span></li>
+    </ul>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="sec" id="faq">
+    <div class="kicker">— 你最关心的 —</div>
+    <h2>常见问题</h2>
+    <div class="divider"></div>
+
+    <details class="qa-item" open>
+      <summary>零基础可以学吗？<span class="q-mark"></span></summary>
+      <div class="ans">完全可以。第一天初级阶段就是为零基础学员打造，从认知到手感一步步来，不需要任何音乐或疗愈基础。</div>
+    </details>
+    <details class="qa-item">
+      <summary>7 天能学会吗？<span class="q-mark"></span></summary>
+      <div class="ans">能。三天打底、三天深化、一天上手到带场，课程节奏经过 7 年打磨。七天里你住进农庄，全天候沉浸练习，比零散周末班效率高得多。</div>
+    </details>
+    <details class="qa-item">
+      <summary>食宿条件怎么样？<span class="q-mark"></span></summary>
+      <div class="ans">中高级在启东田仓农庄，含全餐与住宿，环境安静、自然，是天然道场。农庄班车统一 13:00 从上海七宝心院发车。</div>
+    </details>
+    <details class="qa-item">
+      <summary>证书被认可吗？<span class="q-mark"></span></summary>
+      <div class="ans">简念® 为注册商标，课程体系对应开源教材五大章。国家职业证书由权威机构颁发，简念证书官网可查编号，双证覆盖职业技能与品牌专业度。</div>
+    </details>
+    <details class="qa-item">
+      <summary>学完能变现吗？<span class="q-mark"></span></summary>
+      <div class="ans">中级起可收费做基础个案、开小型音浴沙龙；高级可独立执业、开导师课。课程含商业模块：定价、邀约、场域布置、私域转化。</div>
+    </details>
+    <details class="qa-item">
+      <summary>支持分期付款吗？<span class="q-mark"></span></summary>
+      <div class="ans">支持订金锁位报名，余款开课前 30 天结清，减轻一次性支付压力。</div>
+    </details>
+    <details class="qa-item">
+      <summary>可以复训吗？<span class="q-mark"></span></summary>
+      <div class="ans">可以，复训仅收食宿成本 400–600 元/次，帮助持续精进。</div>
+    </details>
+    <details class="qa-item">
+      <summary>有哪些禁忌人群？<span class="q-mark"></span></summary>
+      <div class="ans">孕妇、严重心脏病、癫痫、体内有金属植入物、急性精神疾病等需提前告知，部分情况不接个案并建议转介医疗。</div>
+    </details>
+  </section>
+
+  <!-- ===== 安全 ===== -->
+  <section class="sec" id="safety">
+    <div class="kicker">— 底线先讲清楚 —</div>
+    <h2>疗愈安全底线</h2>
+    <div class="divider"></div>
+    <div class="safety">
+      <span class="label">— Bottom Line —</span>
+      <ul>
+        <li>颂钵疗愈是辅助放松手段，不替代医疗诊断与治疗</li>
+        <li>开课前需填写健康核查表，如实告知身体状况</li>
+        <li>孕妇、癫痫、严重心脏病、体内金属植入、急性精神疾病等列为禁忌或需评估</li>
+        <li>疗愈师自我保护：能量边界、不被带走、五分钟调频复原</li>
+        <li>商业不媚俗：定价透明、边界清晰、不承诺治疗、只做辅助疗愈</li>
+      </ul>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+
+<!-- ===== 报名 ===== -->
+<section class="apply" id="apply">
+  <div class="kicker">— Join Us —</div>
+  <h3>现在报名，锁定席位</h3>
+  <div class="line"></div>
+  <div class="steps">
+    <div><b>01</b>填写报名表，提交个人信息</div>
+    <div><b>02</b>添加微信确认名额</div>
+    <div><b>03</b>支付订金锁定席位</div>
+    <div><b>04</b>收到课前须知与教材预习包</div>
+    <div><b>05</b>按时报到，正式开课</div>
+  </div>
+  <div class="contact">
+    <div class="qr">
+      <img src="docs/assets/微信二维码.jpg" alt="简念颂钵音疗中心 · 微信咨询二维码">
+      <div class="qr-cap">
+        <b>扫码添加润泽老师</b>
+        <span>微信：ReynSound（备注「颂钵报名」）</span>
+      </div>
+    </div>
+    <div class="info">
+      <p><b>微信咨询</b><br><a href="weixin://dl/chat?ReynSound">ReynSound</a>（点击直接唤起微信聊天）</p>
+      <p><b>电话咨询</b><br><a href="tel:16602122575">16602122575</a>（每日 09:00 – 21:00）</p>
+      <p><b>课程地址</b><br>启东田仓农庄（上海七宝心院班车 13:00 发车）</p>
+      <p><b>开源教材</b><br>github.com/q1z2q3-debug/singbowl-healing-course</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="big">简 念</div>
+  简单呼吸 · 正念虔行<br>
+  简念® 为注册商标 · 课程证书官网可查编号<br>
+  <span style="font-family:Georgia,serif;font-style:italic;">&copy; 2026 Janine Sound Healing. All rights reserved.</span>
+</footer>
+
+</body>
+</html>
